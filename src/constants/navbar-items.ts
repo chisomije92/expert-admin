@@ -7,7 +7,7 @@ import Wallet from "../components/ui/icons/Wallet";
 export const NAV_BAR_ITEMS = [
   {
     id: "calculator",
-    label: "Calculator",
+    label: "Budgeting",
     comp: Calculator,
   },
   {
@@ -17,17 +17,17 @@ export const NAV_BAR_ITEMS = [
   },
   {
     id: "search",
-    label: "Search",
+    label: "Search Activity",
     comp: Search,
   },
   {
     id: "wallet",
-    label: "Wallet",
+    label: "Payout Center",
     comp: Wallet,
   },
   {
     id: "shop",
-    label: "Shop",
+    label: "Marketplace",
     comp: Shop,
   },
 ];
