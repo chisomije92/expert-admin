@@ -21,10 +21,10 @@ interface TooltipContextValue {
 const TooltipContext = createContext<TooltipContextValue | null>(null);
 
 const positions: Record<TooltipPosition, string> = {
-  top: "bottom-full left-1/2 -translate-x-1/2 mb-2",
-  bottom: "top-full right-0 mt-2",
-  left: "right-full top-1/2 -translate-y-1/2 mr-2",
-  right: "left-full top-1/2 -translate-y-1/2 ml-2",
+  top: "bottom-full left-1/2 -translate-x-1/2 mb-2 before:content-[''] before:absolute before:top-full before:left-1/2 before:-translate-x-1/2 before:border-l-4 before:border-r-4 before:border-t-4 before:border-transparent before:border-t-black",
+  bottom: "top-full left-1/2 -translate-x-1/2 mt-2 before:content-[''] before:absolute before:bottom-full before:left-1/2 before:-translate-x-1/2 before:border-l-4 before:border-r-4 before:border-b-4 before:border-transparent before:border-b-black",
+  left: "right-full top-1/2 -translate-y-1/2 mr-2 before:content-[''] before:absolute before:left-full before:top-1/2 before:-translate-y-1/2 before:border-t-4 before:border-b-4 before:border-l-4 before:border-transparent before:border-l-black",
+  right: "left-full top-1/2 -translate-y-1/2 ml-2 before:content-[''] before:absolute before:right-full before:top-1/2 before:-translate-y-1/2 before:border-t-4 before:border-b-4 before:border-r-4 before:border-transparent before:border-r-black",
 };
 
 export function Tooltip({

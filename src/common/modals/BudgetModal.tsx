@@ -38,7 +38,7 @@ const BudgetModal = () => {
         <div className=" bg-primary-blue-800 h-[16.313rem] rounded-t-lg">
           <div className="w-full h-full px-8 flex justify-end items-end">
             <Image
-              src={"/Sketch.png"}
+              src={"/images/Sketch.png"}
               width={300}
               height={300}
               className="object-contain w-12/12 h-[13.313rem] translate-y-3  "
