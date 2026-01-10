@@ -29,6 +29,9 @@
   --background: #ffffff;
   --foreground: #171717;
 
+  --main-black: hsla(0, 0%, 10%, 1);
+
+
   --primary-green-700: hsla(165, 70%, 21%, 1);
   --primary-green-300:  hsla(165, 65%, 26%, 0.15);
   --primary-green-800: hsla(165, 65%, 26%, 1);
@@ -38,8 +41,21 @@
 
   --primary-purple-500: hsla(240, 99%, 63%, 1);
 
-  --error-500: hsla(4, 86%, 58%, 1);
+  --primary-gray-900: hsla(240, 6%, 10%, 1);
+  --primary-gray-300: hsla(0, 0%, 84%, 1); 
+  --primary-gray-200: hsla(0, 0%, 59%, 1);
+  --primary-gray-100: hsla(0, 0%, 73%, 0.6);
+  --primary-gray-80: hsla(0, 0%, 14%, 1);
+  --mid-gray: hsla(0, 0%, 38%, 1);
 
+
+  --primary-blue-600: hsla(240, 79%, 52%, 1);
+  --primary-blue-800: hsla(208, 69%, 15%, 1);;
+
+
+  --error-500: hsla(4, 86%, 58%, 1);
+/* 23px */
+--font-xxl: 1.4375rem;
   /* 19px  */
   --font-lg-2: 1.1875rem;
   /* 10px */
@@ -60,11 +76,28 @@
   --color-primary-green-800: var(--primary-green-800);
   --color-primary-green-500: var(--primary-green-500);
 
+  --color-primary-gray-900: var(--primary-gray-900);
+  --color-primary-gray-300: var(--primary-gray-300);
+  --color-primary-gray-200: var(--primary-gray-200);
+  --color-primary-gray-100: var(--primary-gray-100);
+  --color-primary-gray-80: var(--primary-gray-80);
+  --color-mid-gray: var(--mid-gray);
+
+
   --color-primary-teal-500: var(--primary-teal-500);
 
   --color-primary-purple-500: var(--primary-purple-500);
 
+  --color-primary-blue-600: var(--primary-blue-600);
+  --color-primary-blue-800: var(--primary-blue-800);
+
+  --color-main-black: var(--main-black);
+
   --color-error-500: var(--error-500);
+
+  --text-xxl-2: var(--font-xxl-2);
+  --text-lg-2: var(--font-lg-2); 
+  --text-xxs: var(--font-xxs);
 
 }
 

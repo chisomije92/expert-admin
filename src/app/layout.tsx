@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { ModalProvider } from "../store/ModalProvider";
 
 export const metadata: Metadata = {
   title: "Expert Listing Admin",
@@ -13,7 +14,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-euclid antialiased`}>{children}</body>
+      <body className={`font-euclid antialiased`}>
+        <ModalProvider>{children}</ModalProvider>
+      </body>
     </html>
   );
 }
